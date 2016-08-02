@@ -1,3 +1,3 @@
 Welcome to the **c3web** wiki!
 
-[[page2]]
+[[page-2]]
